@@ -1,0 +1,246 @@
+{
+  "project": "JARVIS AI Avatar Suite",
+  "program": "MARK LVII - PERSONAL AI SYSTEM",
+  "source_image": "image_3.png",
+  "subject": {
+    "id": "user_001",
+    "pose": "Frontal, neutral expression",
+    "attributes": {
+      "glasses": "Yes",
+      "facial_hair": "Light beard"
+    }
+  },
+  "holographic_interface_parameters": {
+    "primary_color_scheme": [
+      "#00FFFF",
+      "#00CED1"
+    ],
+    "secondary_color_scheme": [
+      "#FFA500",
+      "#32CD32"
+    ],
+    "base_transparency": "0.8 (Alpha channel)",
+    "animation_types": [
+      "Digital Glitch",
+      "Scan Lines",
+      "Particle Drift",
+      "Wireframe Rotation"
+    ],
+    "data_stream_font": "Monospaced (e.g., Roboto Mono)",
+    "biometric_markers": "Crosshairs, Eye/Mouth alignment points"
+  },
+  "avatar_variations": [
+    {
+      "id": "avatar_001_wireframe",
+      "name": "Digital Wireframe",
+      "description": "A polygon-based wireframe with real-time depth mapping.",
+      "visual_style": [
+        "Polygon Mesh",
+        "Neon Outline",
+        "Transparent Surfaces"
+      ],
+      "color": "#00FFFF",
+      "key_points": {
+        "left_eye": {
+          "x": 470,
+          "y": 295
+        },
+        "right_eye": {
+          "x": 680,
+          "y": 295
+        },
+        "mouth_center": {
+          "x": 575,
+          "y": 465
+        }
+      },
+      "overlays": [
+        "Eye Alignment Grid",
+        "Mouth Alignment Points"
+      ]
+    },
+    {
+      "id": "avatar_002_hologram",
+      "name": "Neon Hologram",
+      "description": "A full-color, high-definition hologram with cybernetic details.",
+      "visual_style": [
+        "Translucent Texture",
+        "Glow Effect",
+        "Cybernetic Implants"
+      ],
+      "color": "#00CED1",
+      "key_points": {
+        "left_eye": {
+          "x": 875,
+          "y": 285
+        },
+        "right_eye": {
+          "x": 1085,
+          "y": 285
+        },
+        "mouth_center": {
+          "x": 980,
+          "y": 455
+        }
+      },
+      "overlays": [
+        "Forehead Data Scanners"
+      ]
+    },
+    {
+      "id": "avatar_003_particles",
+      "name": "Particle-Dot Cloud",
+      "description": "An organic, evolving face created from a dense particle cloud.",
+      "visual_style": [
+        "Pointillism",
+        "Waveform Integration",
+        "Particle Dissipation"
+      ],
+      "color": "#FFA500",
+      "key_points": {
+        "left_eye": {
+          "x": 470,
+          "y": 685
+        },
+        "right_eye": {
+          "x": 680,
+          "y": 685
+        },
+        "mouth_center": {
+          "x": 575,
+          "y": 855
+        }
+      },
+      "overlays": [
+        "Audio Waveform (Bottom)"
+      ]
+    },
+    {
+      "id": "avatar_004_android",
+      "name": "Synthetic Android",
+      "description": "A sleek, manufactured android with precise internal components.",
+      "visual_style": [
+        "Sleek Metal",
+        "Exposed Internals",
+        "HUD Projections"
+      ],
+      "color": "#32CD32",
+      "key_points": {
+        "left_eye": {
+          "x": 875,
+          "y": 685
+        },
+        "right_eye": {
+          "x": 1085,
+          "y": 685
+        },
+        "mouth_center": {
+          "x": 980,
+          "y": 855
+        }
+      },
+      "overlays": [
+        "HUD Corner Scopes"
+      ]
+    }
+  ],
+  "suite_layout": {
+    "_note": "Added for the renderer (gui/avatar_suite.py). Everything above is the original design spec and is read as-is.",
+    "title": "VOICE INTERFACE",
+    "grid": [
+      "avatar_001_wireframe",
+      "avatar_002_hologram",
+      "avatar_003_particles",
+      "avatar_004_android"
+    ],
+    "tiles": {
+      "avatar_001_wireframe": {
+        "source": "live_mesh",
+        "image": "wireframe.png",
+        "labels": [
+          "EYE ALIGNMENT",
+          "MOUTH ALIGNMENT"
+        ]
+      },
+      "avatar_002_hologram": {
+        "source": "image",
+        "image": "hologram.png",
+        "labels": [
+          "EYE ALIGNMENT"
+        ],
+        "landmarks": {
+          "eye_l": [
+            0.423,
+            0.395
+          ],
+          "eye_r": [
+            0.65,
+            0.395
+          ],
+          "mouth": [
+            0.53,
+            0.667
+          ]
+        },
+        "forehead_scanners": [
+          [
+            0.335,
+            0.2
+          ],
+          [
+            0.735,
+            0.2
+          ]
+        ]
+      },
+      "avatar_003_particles": {
+        "source": "image",
+        "image": "particles.png",
+        "particles": "particles.npz",
+        "labels": [
+          "MOUTH ALIGNMENT"
+        ],
+        "landmarks": {
+          "eye_l": [
+            0.465,
+            0.41
+          ],
+          "eye_r": [
+            0.665,
+            0.41
+          ],
+          "mouth": [
+            0.585,
+            0.665
+          ]
+        }
+      },
+      "avatar_004_android": {
+        "source": "image",
+        "image": "android.png",
+        "labels": [
+          "MOUTH ALIGNMENT"
+        ],
+        "landmarks": {
+          "eye_l": [
+            0.42,
+            0.425
+          ],
+          "eye_r": [
+            0.653,
+            0.425
+          ],
+          "mouth": [
+            0.554,
+            0.653
+          ]
+        },
+        "scope": [
+          0.885,
+          0.125,
+          0.065
+        ]
+      }
+    }
+  }
+}

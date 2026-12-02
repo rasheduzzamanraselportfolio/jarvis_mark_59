@@ -1,0 +1,22 @@
+.DS_Store
+JARVIS Uploads/
+Mark-LVII-avatar-suite.zip
+
+Mark-LVII-main/config/api_keys.json
+Mark-LVII-main/config/certs/
+Mark-LVII-main/config/whatsapp_web/
+Mark-LVII-main/**/token*.json
+Mark-LVII-main/**/client_secret*.json
+Mark-LVII-main/*credentials*.json
+Mark-LVII-main/.env
+Mark-LVII-main/.env.*
+Mark-LVII-main/memory/long_term.json
+Mark-LVII-main/memory/routines.json
+Mark-LVII-main/memory/*.db
+Mark-LVII-main/config/project_briefs/
+
+Mark-LVII-main/**/__pycache__/
+Mark-LVII-main/**/*.py[cod]
+Mark-LVII-main/build/
+Mark-LVII-main/dist/
+Mark-LVII-main/*.egg-info/
