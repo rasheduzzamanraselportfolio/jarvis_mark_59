@@ -1,0 +1,13 @@
+# Self-hosted Steel Browser.   Start:  docker compose -f docker-compose.steel.yml up -d
+# API: http://localhost:3000    Watch the browser: http://localhost:3000/ui
+# The API has NO authentication, so the ports are bound to this machine only.
+services:
+  steel:
+    image: ghcr.io/steel-dev/steel-browser:latest
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:9223:9223"
+    environment:
+      - DOMAIN=localhost:3000
+      - CDP_DOMAIN=localhost:9223
+    restart: unless-stopped
